@@ -1,0 +1,34 @@
+:root{--bg:#fff;--fg:#111;--sub:#555;--line:#d9d9d9;--card:#f4f4f4;--link:#0050b3;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f2;--sub:#b3b3b3;--line:#333;--card:#161616;--link:#8cc2ff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-underline-offset:.15em}
+a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+header.site{padding:2.5rem 0 1rem;text-align:center}
+header.site img{width:7rem;height:7rem;border-radius:22%}
+h1{font-size:2rem;margin:.75rem 0 .25rem;line-height:1.3}
+.lead{font-size:1.2rem;font-weight:700;margin:.25rem 0 1rem}
+h2{font-size:1.35rem;margin:2.5rem 0 .75rem;padding-top:1rem;border-top:1px solid var(--line);line-height:1.4}
+h3{font-size:1.1rem;margin:1.75rem 0 .5rem;line-height:1.5}
+p,ul,ol{margin:.75rem 0}
+ul,ol{padding-left:1.4rem}
+li{margin:.4rem 0}
+.sub{color:var(--sub)}
+.badge{display:inline-block;border:1px solid var(--fg);border-radius:.5rem;padding:.4rem 1rem;font-weight:700;margin:.5rem 0}
+.features{list-style:none;padding:0}
+.features li{background:var(--card);border-radius:.9rem;padding:1rem 1.1rem;margin:.75rem 0}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.25rem 0;padding:0;list-style:none}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;border-radius:1rem;border:1px solid var(--line);display:block}
+.shots figcaption{font-size:.9rem;color:var(--sub);text-align:center;margin-top:.4rem;line-height:1.5}
+@media (min-width:36rem){.shots{grid-template-columns:repeat(4,1fr)}}
+nav.links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:center;margin:1rem 0}
+nav.links a{display:inline-block;padding:.5rem .25rem;min-height:2.75rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;text-align:center;color:var(--sub);font-size:.9rem}
+.back{display:inline-block;padding:.75rem 0;min-height:2.75rem}
+dl.faq dt{font-weight:700;margin-top:1.5rem}
+dl.faq dd{margin:.4rem 0 0}
+dl.faq dd ul{margin:.25rem 0}
+.note{background:var(--card);border-radius:.75rem;padding:.75rem 1rem}
