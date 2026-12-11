@@ -32,3 +32,7 @@ dl.faq dt{font-weight:700;margin-top:1.5rem}
 dl.faq dd{margin:.4rem 0 0}
 dl.faq dd ul{margin:.25rem 0}
 .note{background:var(--card);border-radius:.75rem;padding:.75rem 1rem}
+.place{display:grid;grid-template-columns:minmax(0,11rem) 1fr;gap:1.25rem;align-items:center;margin:2rem 0 0}
+.place img{width:100%;height:auto;border-radius:1rem;border:1px solid var(--line);display:block}
+.place h2{margin-top:0;border-top:0;padding-top:0}
+@media (max-width:30rem){.place{grid-template-columns:1fr;justify-items:center;text-align:center}.place img{max-width:11rem}}
